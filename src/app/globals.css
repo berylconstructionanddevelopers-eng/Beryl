@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+:root {
+  --beryl-bg: #FAFAF8;
+  --beryl-section: #F4F1EC;
+  --beryl-card: #FFFFFF;
+  --beryl-text: #222222;
+  --beryl-muted: #666666;
+  --beryl-gold: #C9A14A;
+  --beryl-gold-dark: #B08F3A;
+  --beryl-green: #1B5E4B;
+  --beryl-green-dark: #154A3C;
+  --beryl-border: #E8E8E8;
+}
+
+@theme inline {
+  --color-beryl-bg: var(--beryl-bg);
+  --color-beryl-section: var(--beryl-section);
+  --color-beryl-card: var(--beryl-card);
+  --color-beryl-text: var(--beryl-text);
+  --color-beryl-muted: var(--beryl-muted);
+  --color-beryl-gold: var(--beryl-gold);
+  --color-beryl-gold-dark: var(--beryl-gold-dark);
+  --color-beryl-green: var(--beryl-green);
+  --color-beryl-green-dark: var(--beryl-green-dark);
+  --color-beryl-border: var(--beryl-border);
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --shadow-soft: 0 2px 20px rgb(0 0 0 / 0.06);
+  --shadow-lift: 0 8px 40px rgb(0 0 0 / 0.1);
+}
+
+* {
+  border-color: var(--beryl-border);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--beryl-bg);
+  color: var(--beryl-text);
+  font-family: var(--font-inter), system-ui, sans-serif;
+}
+
+::selection {
+  background-color: rgba(27, 94, 75, 0.15);
+  color: var(--beryl-text);
+}
